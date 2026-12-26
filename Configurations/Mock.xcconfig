@@ -1,0 +1,5 @@
+#include "Base.xcconfig"
+APP_ENVIRONMENT = mock
+APP_DISPLAY_NAME = Notes Local
+API_BASE_URL =
+APP_BUNDLE_ID = $(BASE_BUNDLE_ID).mock

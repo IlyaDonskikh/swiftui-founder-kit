@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 338" width="1280" height="338" role="img" aria-labelledby="title">
+  <title id="title">SwiftUI Founder Kit. Build your first iOS app with AI.</title>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="338" rx="28"/></clipPath>
+    <g id="flower">
+      <ellipse cy="-85" rx="36" ry="70" transform="rotate(0)"/>
+      <ellipse cy="-85" rx="36" ry="70" transform="rotate(36)"/>
+      <ellipse cy="-85" rx="36" ry="70" transform="rotate(72)"/>
+      <ellipse cy="-85" rx="36" ry="70" transform="rotate(108)"/>
+      <ellipse cy="-85" rx="36" ry="70" transform="rotate(144)"/>
+      <ellipse cy="-85" rx="36" ry="70" transform="rotate(180)"/>
+      <ellipse cy="-85" rx="36" ry="70" transform="rotate(216)"/>
+      <ellipse cy="-85" rx="36" ry="70" transform="rotate(252)"/>
+      <ellipse cy="-85" rx="36" ry="70" transform="rotate(288)"/>
+      <ellipse cy="-85" rx="36" ry="70" transform="rotate(324)"/>
+      <circle r="38" fill="#f8e9af"/>
+    </g>
+    <path id="leaf" d="M0 0Q-49 -62 0 -141Q49 -62 0 0Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#000000" d="M0 0H1280V338H0Z"/>
+    <g font-family="Helvetica Neue,Arial,sans-serif" fill="#fcfaf1">
+      <text x="64" y="83" font-size="18" font-weight="600" letter-spacing="3.8" fill="#f8e9af">SWIFT 6   /   iOS 18+   /   MIT</text>
+      <text x="60" y="184" font-size="86" font-family="Georgia,Times New Roman,serif" font-weight="bold" letter-spacing="-3">SwiftUI Founder Kit</text>
+      <text x="65" y="255" font-size="33" letter-spacing="-0.7">Build your first iOS app with AI.</text>
+    </g>
+    <g fill="#9bbdaf">
+      <path d="M982 370Q1000 229 1103 136" fill="none" stroke="#9bbdaf" stroke-width="6"/>
+      <use href="#leaf" transform="translate(1009 259) rotate(-40) scale(1.12)"/>
+      <use href="#leaf" transform="translate(995 305) rotate(67) scale(1.35)"/>
+      <use href="#leaf" transform="translate(988 340) rotate(-65)"/>
+    </g>
+    <use href="#flower" transform="translate(1127 90) rotate(12) scale(1.1)" fill="#ff804d"/>
+    <use href="#flower" transform="translate(1250 340) rotate(-12) scale(.62)" fill="#f2c565"/>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+// A fresh checkout can run the offline scheme without a local override.
+BASE_BUNDLE_ID = com.example.swiftuifounderkit
+DEV_API_BASE_URL =
+PROD_API_BASE_URL =
+#include? "Local.xcconfig"

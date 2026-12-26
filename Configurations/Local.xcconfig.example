@@ -1,0 +1,6 @@
+// Copy to Local.xcconfig for local overrides. This file is not a secret store.
+// The empty $() keeps the double slash from starting an Xcode comment.
+BASE_BUNDLE_ID = com.example.yourapp
+// DEVELOPMENT_TEAM = YOURTEAMID
+// DEV_API_BASE_URL = https:/$()/dev.example.com/v1
+// PROD_API_BASE_URL = https:/$()/api.example.com/v1
